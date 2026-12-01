@@ -1,0 +1,5 @@
+Task 1 — KNN Subscription Classifier
+Run task1_knn.py and paste the complete terminal output below.
+
+False Positive: The model predicts yes (subscription), but the customer actually did not subscribe.
+False Negative: The model predicts no subscription, but the customer actually subscribed.
