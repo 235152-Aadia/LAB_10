@@ -1,0 +1,7 @@
+Task 3 — Compare Two Classifiers Fairly
+Run task3_comparison.py and paste the complete terminal output below.
+
+Conclusion guide:
+False negatives are actual subscribers that the model predicted as no. Recall measures the
+fraction of actual subscribers found by the model. Higher recall reduces missed customers,
+although it may also increase false positives.
